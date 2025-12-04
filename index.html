@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Online Resume Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="theme-btn" onclick="toggleTheme()">🌙</button>
+
+<div class="container">
+  <!-- FORM -->
+  <div class="form">
+    <h2>Enter Details</h2>
+
+    <input id="name" placeholder="Full Name">
+    <input id="email" placeholder="Email">
+    <input id="phone" placeholder="Phone">
+
+    <label>Profile Photo</label>
+    <input type="file" id="photo" accept="image/*" onchange="loadPhoto(event)">
+
+    <textarea id="skills" placeholder="Skills (comma separated)"></textarea>
+    <textarea id="education" placeholder="Education"></textarea>
+    <textarea id="projects" placeholder="Projects"></textarea>
+
+    <button onclick="generate()">Generate Resume</button>
+  </div>
+
+  <!-- PREVIEW -->
+  <div class="preview" id="preview">
+    <img id="profilePic">
+    <h1 id="n"></h1>
+    <p id="e"></p>
+    <p id="p"></p>
+
+    <h3>Skills</h3>
+    <div id="s" class="chips"></div>
+
+    <h3>Education</h3>
+    <p id="edu"></p>
+
+    <h3>Projects</h3>
+    <p id="pro"></p>
+
+    <button onclick="download()">Download PDF</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
